@@ -1,9 +1,9 @@
 cask "neomacs" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.0.20"
-  sha256 arm:   "e2d1b366eaae147428444e380296b5b6a9298411fe19685668896002e31449e9",
-         intel: "39fe343b3155f4b87ec3d897d044b0fba35c97793d654585fd179d1da08ead5f"
+  version "0.0.21"
+  sha256 arm:   "a28b4d22c11418f10b23c2642142a702891e1a1953e9f26a4c569a5db0b85486",
+         intel: "330e561d44ed79af569c89c69ec8034d78839cad25211d0f9745e996bf33acd7"
 
   url "https://github.com/eval-exec/neomacs/releases/download/v#{version}/neomacs-#{version}-#{arch}-apple-darwin.dmg"
   name "Neomacs"
